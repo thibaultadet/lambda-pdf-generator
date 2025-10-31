@@ -1,0 +1,16 @@
+{
+  "name": "lambda-pdf-generator",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "AWS Lambda function to convert HTML to PDF using Puppeteer on AWS Lambda.",
+  "main": "src/index.js",
+  "scripts": {
+    "lint": "echo 'No linter configured'",
+    "test": "node -e \"console.log('No tests yet')\""
+  },
+  "dependencies": {
+    "@sparticuz/chromium": "^130.0.0",
+    "puppeteer-core": "^23.6.0"
+  }
+}
